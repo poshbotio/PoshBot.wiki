@@ -1,4 +1,0 @@
-Concepts
---------
-* [[Home]]
-* [[Quickstart]]
