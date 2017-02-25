@@ -19,3 +19,6 @@ Usage
 Security
 * [[Command Authorization]]
 
+Plugins
+* [[Development]]
+* [[Custom Responses]]
