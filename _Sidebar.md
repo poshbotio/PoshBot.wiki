@@ -11,9 +11,9 @@
 * [[Plugins]]
 * [[Triggers]]
 * [[Command Authorization]]
-  * [[Permissions]]
-  * [[Roles]]
-  * [[Groups]]
+  * [Permissions](https://github.com/devblackops/PoshBot/wiki/Command-Authorization#permissions)
+  * [Roles](https://github.com/devblackops/PoshBot/wiki/Command-Authorization#roles)
+  * [Groups](https://github.com/devblackops/PoshBot/wiki/Command-Authorization#groups)
 
 **Builtin Commands**
 ----------------
