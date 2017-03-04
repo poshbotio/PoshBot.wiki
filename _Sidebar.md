@@ -9,6 +9,7 @@
 --------
 * [[Bot Configuration]]
 * [[Plugins]]
+* [[Triggers]]
 * [[Command Authorization]]
   * [[Permissions]]
   * [[Roles]]
