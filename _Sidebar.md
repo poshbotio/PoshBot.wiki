@@ -22,7 +22,7 @@
   * [[Help]]
   * [[Status]]
 
-* Command Authorization
+* Security
   * [[Add-GroupRole]]
   * [[Add-GroupUser]]
   * [[Add-RolePermission]]
