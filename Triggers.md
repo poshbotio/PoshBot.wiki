@@ -1,5 +1,5 @@
 
-A trigger tells PoshBot what to look for in a incomming chat message.
+A trigger tells PoshBot what to look for in an incomming chat message.
 Upon receiving a message, PoshBot will search through all loaded plugins and looking for a command trigger that matches the message.
 The most common trigger will be `Command` which tells PoshBot to look at the text of the message and determine if it is a command string.
 Once a match is found, that command will be executed.
